@@ -4,3 +4,4 @@ coverage/
 dist/
 *.log
 docs
+server/.env.example
